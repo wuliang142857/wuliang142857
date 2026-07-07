@@ -5,6 +5,15 @@ personal knowledge systems.
 
 中文里更准确地说：我喜欢把日常里重复、零散、容易出错的事情，整理成稳定、顺手的小工具。
 
+## Currently Building
+
+Private tools for capture, workflow automation, and personal knowledge
+management.
+
+## Toolbox
+
+TypeScript · Cloudflare Workers · Cloudflare Pages · D1 · Tauri · Astro
+
 ## Focus
 
 - Desktop and web utilities with TypeScript
@@ -19,7 +28,7 @@ personal knowledge systems.
 - [2fa-tool](https://github.com/wuliang142857/2fa-tool) - a lightweight TOTP
   authenticator experiment for Cloudflare Pages.
 - [stars](https://github.com/wuliang142857/stars) - a small Cloudflare D1-backed
-  account utility API.
+  utility API experiment.
 - [whosonfirst-data-admin-cn](https://github.com/wuliang142857/whosonfirst-data-admin-cn)
   - a maintained fork with multilingual place-name additions for China
   administrative data.
